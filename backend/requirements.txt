@@ -1,0 +1,10 @@
+flask
+transformers
+torch
+datasets
+evaluate
+rouge-score
+numpy
+pandas
+nltk
+sentencepiece
